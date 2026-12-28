@@ -1,0 +1,22 @@
+{
+  "notes": "candidate-91 r5 two-Spark switched dev profile with checked-out spark_ds41 mounted for faster-start screening.",
+  "extends": {
+    "config": "experiments/2026-12-27-candidate-91/tp2-switched-dev.json"
+  },
+  "set": {
+    "container": {
+      "mounts": [
+        [
+          "{checkout}/cache",
+          "/cache",
+          "rw"
+        ],
+        [
+          "{checkout}/packages/spark_ds41/spark_ds41",
+          "/usr/local/lib/python3.14/dist-packages/spark_ds41",
+          "ro"
+        ]
+      ]
+    }
+  }
+}
