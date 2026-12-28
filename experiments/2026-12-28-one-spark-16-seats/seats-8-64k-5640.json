@@ -1,0 +1,11 @@
+{
+  "notes": "candidate-91 r6 64 KiB tp1 with +168 expert slots (5,640 global_slots, 526 prefill_memory_slots) using the 3.0 GiB freed by 64 KiB pages + memory-saver.",
+  "extends": {
+    "config": "experiments/2026-12-27-candidate-91/tp1.json"
+  },
+  "set": {
+    "expert_offload": {
+      "global_slots": 5640
+    }
+  }
+}

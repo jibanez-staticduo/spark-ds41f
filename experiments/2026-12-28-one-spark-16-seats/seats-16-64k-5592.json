@@ -1,0 +1,15 @@
+{
+  "notes": "candidate-91 r6 64 KiB tp1 with 16 seats and +168 expert slots (5,592 global_slots, 526 prefill_memory_slots).",
+  "extends": {
+    "config": "experiments/2026-12-27-candidate-91/tp1.json"
+  },
+  "set": {
+    "sizing": {
+      "max_num_seqs": 16,
+      "max_num_batched_tokens": 32864
+    },
+    "expert_offload": {
+      "global_slots": 5592
+    }
+  }
+}
