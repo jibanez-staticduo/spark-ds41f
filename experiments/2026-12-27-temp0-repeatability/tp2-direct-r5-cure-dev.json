@@ -1,0 +1,22 @@
+{
+  "notes": "candidate-91 r5 (experiments/2026-12-27-candidate-91/tp2-direct-dev.json) with temp0-repeatability cure (_take_left_over_exchange) mounted over spark_ds41.",
+  "extends": {
+    "config": "experiments/2026-12-27-candidate-91/tp2-direct-dev.json"
+  },
+  "set": {
+    "container": {
+      "mounts": [
+        [
+          "{checkout}/cache",
+          "/cache",
+          "rw"
+        ],
+        [
+          "{checkout}/packages/spark_ds41/spark_ds41",
+          "/usr/local/lib/python3.14/dist-packages/spark_ds41",
+          "ro"
+        ]
+      ]
+    }
+  }
+}
